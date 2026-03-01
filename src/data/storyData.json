@@ -1,0 +1,133 @@
+{
+  "cinematic": {
+    "lines": [
+      "There are people who enter your life",
+      "quietly.",
+      "No announcement.",
+      "No warning.",
+      "They simply arrive —",
+      "and suddenly,",
+      "everything makes sense."
+    ],
+    "closing": "This is a story about one of those people.",
+    "cta": "Enter"
+  },
+  "slides": [
+    {
+      "id": "s0",
+      "type": "intro",
+      "chapter": "A Film by Your Bestfriend",
+      "title": "Our Story",
+      "subtitle": "A Journey of Friendship & Beautiful Memories",
+      "cta": "Begin Our Journey",
+      "emojis": ["🌸", "🌺", "🌷", "🌼", "🌹"],
+      "particleCount": 18
+    },
+    {
+      "id": "s1",
+      "type": "chapter",
+      "chapterLabel": "Chapter One",
+      "date": "18 Feb 2025",
+      "title": "The Day I First Saw You",
+      "body": "Some moments don't announce themselves loudly. They arrive quietly — like the first light of dawn touching still water. That day, February 18th, 2025, was the beginning of something I didn't yet have words for. The universe quietly, beautifully, introduced us.",
+      "emojis": ["🌸", "✨", "🌟", "💫", "🌺"],
+      "particleCount": 16
+    },
+    {
+      "id": "s2",
+      "type": "chapter-right",
+      "chapterLabel": "Chapter Two",
+      "date": "25 Nov – 2 Dec",
+      "title": "2025 — The Wedding Days",
+      "body": "Laughter echoing through decorated halls. Moments stolen between celebrations. The days we spent together at the wedding became something more than memories — threads weaving our friendship into something real, unbreakable, and unforgettable.",
+      "emojis": ["🌿", "🍀", "🌱", "🌾", "🍃"],
+      "particleCount": 18
+    },
+    {
+      "id": "s3",
+      "type": "chat",
+      "chapterLabel": "Chapter Three",
+      "date": "Jan – Feb 2026",
+      "title": "When Two Worlds Connected",
+      "body": "Even apart, we found each other — through screens, voices, and laughter that needed no distance.",
+      "messages": [
+        { "from": "them", "text": "First ever message sent… 11th Jan 💬" },
+        { "from": "me", "text": "And I replied instantly 🙈" },
+        {
+          "from": "them",
+          "text": "Then your voice for the first time — 16 Feb ☎️"
+        },
+        {
+          "from": "me",
+          "text": "And finally your face on screen — 28 Feb 🎥✨"
+        }
+      ],
+      "emojis": ["💌", "💬", "💝", "🌸", "💕"],
+      "particleCount": 14
+    },
+    {
+      "id": "s4",
+      "type": "milestones",
+      "chapterLabel": "Chapter Four",
+      "date": "Every Moment",
+      "title": "A Year of Beautiful Firsts",
+      "cards": [
+        {
+          "icon": "👁️",
+          "date": "18 Feb 2025",
+          "title": "First Sight",
+          "desc": "The universe quietly introduced us."
+        },
+        {
+          "icon": "💒",
+          "date": "25 Nov–2 Dec 2025",
+          "title": "Wedding Days",
+          "desc": "Unforgettable days of joy & music."
+        },
+        {
+          "icon": "💬",
+          "date": "11 Jan 2026",
+          "title": "First Chat",
+          "desc": "The first words that opened a chapter."
+        },
+        {
+          "icon": "📞",
+          "date": "16 Feb 2026",
+          "title": "First Voice Call",
+          "desc": "Hearing your voice for the first time."
+        },
+        {
+          "icon": "🎥",
+          "date": "28 Feb 2026",
+          "title": "First Video Call",
+          "desc": "Seeing you smile across the screen."
+        }
+      ],
+      "emojis": ["⭐", "🌟", "✨", "💛", "🌙"],
+      "particleCount": 18
+    },
+    {
+      "id": "s5",
+      "type": "quote",
+      "chapterLabel": "Chapter Five",
+      "date": "5 & 13 Feb 2026",
+      "title": "Meeting Again, and Again",
+      "bodyBefore": "February 5th — just thirty minutes. Short, but every second counted. And then eight days later…",
+      "quote": "You came to my sister's wedding on the 13th. In a moment that belonged to my family, you somehow made it feel like it belonged to us both.",
+      "bodyAfter": "Surrounded by flowers and music and people I love most — you were there. And everything felt complete.",
+      "emojis": ["🦋", "🌙", "💜", "🌌", "🔮"],
+      "particleCount": 16
+    },
+    {
+      "id": "s6",
+      "type": "finale",
+      "chapterLabel": "Always & Forever",
+      "date": "One Year",
+      "title": "Of the Best Friendship I've Ever Known",
+      "body": "Every chapter has been a gift. Every laugh, every message, every glance — they all led here. To this. To us.\n\nThank you for being exactly who you are. Thank you for being my person. Here's to a million more beautiful chapters. 🌸",
+      "signature": "— Your Bestfriend 💛",
+      "emojis": ["🌸", "💛", "🤍", "✨", "🎀"],
+      "particleCount": 18
+    }
+  ]
+}
